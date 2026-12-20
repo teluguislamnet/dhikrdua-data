@@ -1,7 +1,7 @@
 {
- "version": 1,
- "size": 179830,
- "sha256": "31cfff51d654a31ab6ebf514ddd43b836c00353d2511d3bc7b779cb474bd1e23",
- "generatedAt": "2026-11-16T16:09:44Z",
- "sourceModified": "2026-11-15T23:24:51"
+ "version": 2,
+ "size": 179767,
+ "sha256": "905b6e616d2eed9441dcad4ab943e2a1c18348dd90df2caf58ed125c4d27bf03",
+ "generatedAt": "2026-12-20T19:16:05Z",
+ "sourceModified": "2026-12-20T23:11:06"
 }

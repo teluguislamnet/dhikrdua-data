@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "format": 1,
  "books": {
   "hisnul-muslim": 9,
@@ -7,7 +7,7 @@
   "ibn-baz-dua": 3,
   "abbad-dua": 1,
   "namaz-dua": 4,
-  "kalim-tayyib": 1,
+  "kalim-tayyib": 2,
   "morning-evening": 2
  },
  "categories": [
