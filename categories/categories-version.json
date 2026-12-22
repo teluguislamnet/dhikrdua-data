@@ -1,9 +1,9 @@
 {
- "version": 5,
- "size": 33264,
- "sha256": "85a9a3fbbb701d40d3759471e60ffeeb2740ef51242981935694eb447a4ac197",
+ "version": 10,
+ "size": 35051,
+ "sha256": "af5864b79492c47fc1c5bc43a349260bfc09c3a8d102a8e828494669b2fafa89",
  "format": 1,
- "generatedAt": "2026-12-20T19:30:46Z",
+ "generatedAt": "2026-12-22T17:06:53Z",
  "images": {
   "ummah.jpg": {
    "size": 31040,

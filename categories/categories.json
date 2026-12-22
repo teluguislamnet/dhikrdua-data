@@ -1,14 +1,18 @@
 {
- "version": 5,
+ "version": 10,
  "format": 1,
  "books": {
-  "hisnul-muslim": 9,
-  "rabbana-dua": 1,
+  "hisnul-muslim": 10,
+  "rabbana-dua": 2,
   "ibn-baz-dua": 3,
   "abbad-dua": 1,
-  "namaz-dua": 4,
-  "kalim-tayyib": 3,
-  "morning-evening": 2
+  "namaz-dua": 5,
+  "kalim-tayyib": 4,
+  "morning-evening": 2,
+  "day-night-dua": 2,
+  "virtuous-12-duas": 2,
+  "do-dua-like-this": 2,
+  "darood-shareef": 1
  },
  "categories": [
   {
@@ -57,6 +61,12 @@
     {
      "book": "hisnul-muslim",
      "chapter": 27
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      101
+     ]
     }
    ],
    "wide": true,
@@ -71,6 +81,12 @@
     {
      "book": "hisnul-muslim",
      "chapter": 28
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      109
+     ]
     },
     {
      "book": "hisnul-muslim",
@@ -92,8 +108,23 @@
      "chapter": 29
     },
     {
+     "book": "day-night-dua",
+     "duas": [
+      3,
+      4
+     ]
+    },
+    {
      "book": "hisnul-muslim",
      "chapter": 16
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      117,
+      118,
+      119
+     ]
     }
    ],
    "dark": true,
@@ -111,6 +142,13 @@
       28,
       31,
       32
+     ]
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      34,
+      35
      ]
     },
     {
@@ -191,6 +229,13 @@
     {
      "book": "hisnul-muslim",
      "chapter": 25
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      73,
+      74
+     ]
     },
     {
      "book": "hisnul-muslim",
@@ -289,6 +334,12 @@
     {
      "book": "abbad-dua",
      "chapter": 28
+    },
+    {
+     "book": "do-dua-like-this",
+     "duas": [
+      3
+     ]
     }
    ],
    "keywords": "praise glory alhamdulillah hamd stuti"
@@ -310,6 +361,20 @@
     {
      "book": "abbad-dua",
      "chapter": 29
+    },
+    {
+     "book": "darood-shareef",
+     "duas": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ]
     }
    ],
    "keywords": "durood darood salawat salat on prophet blessings"
@@ -383,6 +448,18 @@
     {
      "book": "ibn-baz-dua",
      "chapter": 17
+    },
+    {
+     "book": "virtuous-12-duas",
+     "duas": [
+      3
+     ]
+    },
+    {
+     "book": "do-dua-like-this",
+     "duas": [
+      5
+     ]
     }
    ],
    "keywords": "istighfar astaghfirullah forgive forgiveness repent repentance tauba tawba kshamapana"
@@ -713,6 +790,12 @@
     {
      "book": "hisnul-muslim",
      "chapter": 11
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      15
+     ]
     }
    ],
    "keywords": "home house enter leave illu"
@@ -732,8 +815,20 @@
      "chapter": 13
     },
     {
+     "book": "day-night-dua",
+     "duas": [
+      20
+     ]
+    },
+    {
      "book": "hisnul-muslim",
      "chapter": 14
+    },
+    {
+     "book": "day-night-dua",
+     "duas": [
+      24
+     ]
     },
     {
      "book": "hisnul-muslim",
@@ -833,6 +928,16 @@
     {
      "book": "hisnul-muslim",
      "chapter": 123
+    },
+    {
+     "book": "virtuous-12-duas",
+     "duas": [
+      2,
+      3,
+      7,
+      8,
+      10
+     ]
     }
    ],
    "dark": true,
@@ -1011,6 +1116,12 @@
     {
      "book": "hisnul-muslim",
      "chapter": 98
+    },
+    {
+     "book": "virtuous-12-duas",
+     "duas": [
+      7
+     ]
     }
    ],
    "keywords": "money debt loan market shopping wealth rizq dabbu appu"
@@ -1089,6 +1200,13 @@
     {
      "book": "hisnul-muslim",
      "chapter": 47
+    },
+    {
+     "book": "do-dua-like-this",
+     "duas": [
+      7,
+      9
+     ]
     }
    ],
    "keywords": "family marriage wedding children child kids baby nikah pelli"
@@ -1200,6 +1318,12 @@
     {
      "book": "hisnul-muslim",
      "chapter": 75
+    },
+    {
+     "book": "do-dua-like-this",
+     "duas": [
+      5
+     ]
     }
    ],
    "dark": true,
@@ -1282,6 +1406,12 @@
     {
      "book": "ibn-baz-dua",
      "chapter": 30
+    },
+    {
+     "book": "virtuous-12-duas",
+     "duas": [
+      8
+     ]
     }
    ],
    "image": "assets/categories/feelings/scared.jpg",
@@ -1348,6 +1478,13 @@
     {
      "book": "rabbana-dua",
      "chapter": 21
+    },
+    {
+     "book": "virtuous-12-duas",
+     "duas": [
+      1,
+      10
+     ]
     }
    ],
    "image": "assets/categories/feelings/overwhelmed.jpg",
@@ -1690,6 +1827,12 @@
     {
      "book": "ibn-baz-dua",
      "chapter": 17
+    },
+    {
+     "book": "do-dua-like-this",
+     "duas": [
+      5
+     ]
     }
    ],
    "image": "assets/categories/feelings/guilty.jpg",
